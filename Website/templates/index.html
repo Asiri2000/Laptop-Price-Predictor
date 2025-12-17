@@ -149,11 +149,11 @@
             </div>
         </form>
 
+        {% if pred and pred != 0 %}
         <div class="result">
-            {% if pred_value != 0 %}
-            <p>Estimated Price : LKR {{pred_value}}</p>
-            {% endif %}
+            <h2>Predicted Price: ${{ "%.2f"|format(pred) }}</h2>
         </div>
+        {% endif %}
     </div>
 </body>
 </html>
