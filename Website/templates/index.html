@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style.css">
+    <title>Laptop Price Predictor</title>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="title">Laptop Price Predictor</div>
+        <form action="/" method="POST">
+            <div class="form">
+                <div class="inputfield">
+                    <label for="ram">Ram (GB)</label>
+                    <input class="input" type="text" name="ram" required>
+                </div>
+                <div class="inputfield">
+                    <label for="weight">Weight (Kg)</label>
+                    <input class="input" type="text" name="weight" required>
+                </div>
+                <div class="inputfield">
+                    <label for="company">Company</label>
+                    <div class = "custom_select">
+                        <select name="company" id="company">
+                            <option value="" selected hidden>Select</option>
+                            <option value="ASUS">ASUS</option>
+                            <option value="Acer">Acer</option>
+                            <option value="Alienware">Alienware</option>
+                            <option value="Apple">Apple</option>
+                            <option value="Dell">Dell</option>
+                            <option value="Framework">Framework</option>
+                            <option value="Gigabyte">Gigabyte</option>
+                            <option value="Google">Google</option>
+                            <option value="HP">HP</option>
+                            <option value="Huawei">Huawei</option>
+                            <option value="LG">LG</option>
+                            <option value="Lenovo">Lenovo</option>
+                            <option value="MSI">MSI</option>
+                            <option value="Microsoft">Microsoft</option>
+                            <option value="Panasonic">Panasonic</option>
+                            <option value="Razer">Razer</option>
+                            <option value="Samsung">Samsung</option>
+                            <option value="Sony">Sony</option>
+                            <option value="Toshiba">Toshiba</option>
+                            <option value="Xiaomi">Xiaomi</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="inputfield">
+                    <label for="typename">Type Name</label>
+                    <div class = "custom_select">
+                        <select name="typename" id="typename">
+                            <option value="" selected hidden>Select</option>
+                            <option value="2 in 1 Convertible">2 in 1 Convertible</option>
+                            <option value="Business">Business</option>
+                            <option value="Content Creation">Content Creation</option>
+                            <option value="Gaming">Gaming</option>
+                            <option value="Netbook">Netbook</option>
+                            <option value="Notebook">Notebook</option>
+                            <option value="Ultrabook">Ultrabook</option>
+                            <option value="Workstation">Workstation</option>
+                        </select> 
+                    </div>
+                </div>
+                <div class="inputfield">
+                    <label for="opsys">Operating System</label>           
+                    <div class = "custom_select">
+                        <select name="opsys" id="opsys">
+                            <option value="" selected hidden>Select</option>
+                            <option value="Linux">Linux</option>
+                            <option value="Mac">Mac</option>
+                            <option value="Other">Other</option>
+                            <option value="Windows">Windows</option>
+                        </select> 
+                    </div>
+                </div>
+                <div class="inputfield">
+                    <label for="cpuname">CPU</label>   
+                    <div class = "custom_select">
+                        <select name="cpuname" id="cpuname">
+                            <option value="" selected hidden>Select</option>
+                            <option value="AMD Ryzen 7 7735HS">AMD Ryzen 7 7735HS</option>
+                            <option value="AMD Ryzen 7 7840HS">AMD Ryzen 7 7840HS</option>
+                            <option value="AMD Ryzen 9 7940HS">AMD Ryzen 9 7940HS</option>
+                            <option value="AMD Ryzen 9 7945HX">AMD Ryzen 9 7945HX</option>
+                            <option value="AMD Ryzen 9 7945HX3D">AMD Ryzen 9 7945HX3D</option>
+                            <option value="Apple M2 8-core">Apple M2 8-core</option>
+                            <option value="Apple M3 8-core">Apple M3 8-core</option>
+                            <option value="Apple M3 Max 14-core">Apple M3 Max 14-core</option>
+                            <option value="Apple M3 Max 16-core">Apple M3 Max 16-core</option>
+                            <option value="Apple M3 Pro 11-core">Apple M3 Pro 11-core</option>
+                            <option value="Intel Core Ultra 7 155H">Intel Core Ultra 7 155H</option>
+                            <option value="Intel Core Ultra 9 185H">Intel Core Ultra 9 185H</option>
+                            <option value="Intel Core i5-13420H">Intel Core i5-13420H</option>
+                            <option value="Intel Core i5-13500H">Intel Core i5-13500H</option>
+                            <option value="Intel Core i7-13650HX">Intel Core i7-13650HX</option>
+                            <option value="Intel Core i7-13700H">Intel Core i7-13700H</option>
+                            <option value="Intel Core i9-13900HX">Intel Core i9-13900HX</option>
+                            <option value="Intel Core i9-14900HX">Intel Core i9-14900HX</option>
+                        </select>  
+                    </div>
+                </div>
+                <div class="inputfield">
+                    <label for="gpuname">GPU</label>
+                    <div class = "custom_select">
+                        <select name="gpuname" id="gpuname">
+                            <option value="" selected hidden>Select</option>
+                            <option value="AMD Radeon 760M">AMD Radeon 760M</option>
+                            <option value="AMD Radeon 780M">AMD Radeon 780M</option>
+                            <option value="Apple M3 10-core GPU">Apple M3 10-core GPU</option>
+                            <option value="Apple M3 Max 30-core GPU">Apple M3 Max 30-core GPU</option>
+                            <option value="Apple M3 Max 40-core GPU">Apple M3 Max 40-core GPU</option>
+                            <option value="Apple M3 Pro 18-core GPU">Apple M3 Pro 18-core GPU</option>
+                            <option value="Intel Arc Graphics">Intel Arc Graphics</option>
+                            <option value="Intel Iris Xe Graphics">Intel Iris Xe Graphics</option>
+                            <option value="NVIDIA GeForce RTX 3050 6GB">NVIDIA GeForce RTX 3050 6GB</option>
+                            <option value="NVIDIA GeForce RTX 3070 Ti 8GB">NVIDIA GeForce RTX 3070 Ti 8GB</option>
+                            <option value="NVIDIA GeForce RTX 4050 6GB">NVIDIA GeForce RTX 4050 6GB</option>
+                            <option value="NVIDIA GeForce RTX 4060 8GB">NVIDIA GeForce RTX 4060 8GB</option>
+                            <option value="NVIDIA GeForce RTX 4070 8GB">NVIDIA GeForce RTX 4070 8GB</option>
+                            <option value="NVIDIA GeForce RTX 4080 12GB">NVIDIA GeForce RTX 4080 12GB</option>
+                            <option value="NVIDIA GeForce RTX 4090 16GB">NVIDIA GeForce RTX 4090 16GB</option>
+                            <option value="NVIDIA RTX 2000 Ada 8GB">NVIDIA RTX 2000 Ada 8GB</option>
+                            <option value="NVIDIA RTX 3000 Ada 12GB">NVIDIA RTX 3000 Ada 12GB</option>
+                            <option value="NVIDIA RTX 3500 Ada 12GB">NVIDIA RTX 3500 Ada 12GB</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="check">   
+                    <div>
+                        <label for="touchscreen">Touch Screen</label>
+                        <input type="checkbox" name="touchscreen">
+                    </div>
+                    <div>
+                        <label for="ips">IPS</label>
+                        <input type="checkbox" name="ips">
+                    </div>
+                    <div>
+                        <label for="oled">OLED</label>
+                        <input type="checkbox" name="oled">
+                    </div>
+                </div>
+    
+                <div class="inputfield">
+                    <input class="btn" type="submit" value="Precict Price">
+                </div>
+            </div>
+        </form>
+
+        <div class="result">
+            {% if pred_value != 0 %}
+            <p>Estimated Price : LKR {{pred_value}}</p>
+            {% endif %}
+        </div>
+    </div>
+</body>
+</html>
